@@ -1,4 +1,4 @@
-# Class list:
+# Class hierarchy:
 
 * RPGinia
   * App
