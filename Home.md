@@ -7,7 +7,7 @@ Welcome to the RPGinia wiki!
   * src - engine files
   * tests - test apps
 
-## Class list:
+## Class hierarchy:
 * RPGinia
   * App
     * Loaders
