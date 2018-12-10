@@ -1,6 +1,6 @@
 # Class hierarchy:
 
-* RPGinia
+* [RPGinia](https://github.com/ShcherbaDev/rpginia-new/wiki/RPGinia-class)
   * App
     * Loaders
     * World
