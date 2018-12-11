@@ -12,5 +12,29 @@ Includes main methods to work with engine.
 ### clearPlayground()
 Clears the playground
 
+***
+
 ### setGlobalVariable(name, value)
-Arguments
+Устанавливает глобальные переменные, видимые в классах, которые являються членом класса App
+
+#### Arguments
+| Name  | Type   | Default value | Description             |
+|-------|--------|---------------|-------------------------|
+| name  | String | -             | Global variable's name  |
+| value | All    | -             | Global variable's value |
+
+#### Returns
+Object
+* name - created global variable name
+* value - created global variable value
+
+***
+
+### getGlobalVariable(name)
+Возвращает объект, найденный за именем из аргумента.
+
+#### Returns
+Object {
+    name,
+    value
+}
