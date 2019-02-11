@@ -1,15 +1,3 @@
-# RPGinia
-Welcome to the RPGinia wiki!
-
-## Engine structure
-* docs - engine documentation (maybe i'll delete it)
-* engine
-  * src - engine files
-  * tests - test apps
-
-## Class hierarchy:
-* RPGinia
-  * App
-    * Loaders
-    * World
-    * Keyboard
+# RPGinia docs
+Welcome to the RPGinia documentation! I decided to use Github Wiki because it's simple to use.
+There will be sections like "Getting started", classes description and something else. But now I created Wiki because I can 😎
